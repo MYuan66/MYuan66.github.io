@@ -18,7 +18,7 @@
 
   <title>Minsen Yuan</title>
   <meta name="description"
-    content="Minsen Yuan - PhD student at University of Minnesota working on trajectory optimization and optimal control for autonomous systems.">
+    content="Minsen Yuan - Ph.D. candidate at the University of Minnesota working on trajectory optimization and optimal control for autonomous systems.">
   <meta name="keywords"
     content="Minsen Yuan, trajectory optimization, optimal control, UAV, multi-agent systems, University of Minnesota">
   <meta name="google-site-verification" content="yCBYJgmGATybgz0CYxkFMQcia4mMQXoe4pJ0k5XR5F8" />
@@ -44,7 +44,7 @@
                     Minsen Yuan
                   </p>
                   <p>
-                    Hello! I am a third-year Ph.D. student in Aerospace Engineering and Mechanics at
+                    Hello! I am a Ph.D. candidate in Aerospace Engineering and Mechanics at
                     <a href="https://twin-cities.umn.edu/">the University of Minnesota, Twin Cities</a>,
                     advised by <a href="https://optimalx-group.github.io/people/">Prof. Yue Yu</a> and
                     <a href="https://sites.google.com/umn.edu/rcaverly/lab-members">Prof. Ryan Caverly</a>.
@@ -115,50 +115,6 @@
 
               <tr>
                 <td colspan="2" style="padding:16px;padding-top:24px;">
-                  <h3 style="margin:0;font-size:medium;">Trajectory Optimization for Energy-Sharing UAV-UGV with
-                    Multiple Task Locations</h3>
-                </td>
-              </tr>
-
-
-              <tr>
-                <td style="padding:16px;width:30%;vertical-align:middle">
-                  <img src="My_image/traj.gif" width="100%">
-                </td>
-
-                <td style="padding:8px;width:80%;vertical-align:middle">
-
-                  <span class="papertitle">
-                    Nonlinear Trajectory Optimization Models for Energy-Sharing
-                    UAV-UGV Systems with Multiple Task Locations
-                  </span>
-                  <br>
-
-                  <strong>Minsen Yuan</strong>,
-                  Amanuel Adane,
-                  <a href="https://scholar.google.com/citations?user=zzgmvzYAAAAJ&hl=en">James Humann</a>,
-                  <a href="https://scholar.google.com/citations?user=bwhxFnEAAAAJ&hl=en">Yue Yu</a>
-                  <br>
-
-                  <em>Under Review</em>
-                  <br>
-
-                  <a href="http://arxiv.org/pdf/2603.28447">arXiv</a>
-
-                  <p></p>
-
-                  <p>
-                    A nonlinear program (NLP) formulation for UAV-UGV trajectory optimization
-                    via smoothing of disjunctive constraints, supporting partial UAV recharge
-                    and reducing computation time by orders of magnitude over mixed-integer nonlinear (MINLP)
-                    formulations while maintaining comparable constraint satisfaction.
-                  </p>
-
-                </td>
-              </tr>
-
-              <tr>
-                <td colspan="2" style="padding:16px;padding-top:24px;">
                   <h3 style="margin:0;font-size:medium;">Warm-Started Sequential Convex Programming (SCP) for
                     Multi-Agent
                     Trajectory Optimization</h3>
@@ -173,8 +129,8 @@
                 <td style="padding:8px;width:80%;vertical-align:middle">
 
                   <span class="papertitle">
-                    Sequential Convex Programming with Filtering-Based Warm-Starting
-                    for Continuous-Time Multiagent Quadrotor Trajectory Optimization
+                    Warm-Started Sequential Convex Programming for Multi-Agent Quadrotor
+                    Trajectory Optimization
                   </span>
                   <br>
 
@@ -182,7 +138,7 @@
                   <a href="https://scholar.google.com/citations?user=bwhxFnEAAAAJ&hl=en">Yue Yu</a>
                   <br>
 
-                  <em>Journal of Guidance, Control, and Dynamics (JGCD)</em>
+                  <em>Journal of Guidance, Control, and Dynamics (JGCD)</em>, 49(8), 2026
                   <br>
 
                   <a href="https://arc.aiaa.org/doi/full/10.2514/1.G009548">paper</a>
@@ -201,31 +157,10 @@
                 </td>
               </tr>
 
-              <tr onmouseout="acc_stop()" onmouseover="acc_start()">
-
+              <tr>
                 <td style="padding:16px;width:20%;vertical-align:middle">
-                  <div class="one">
-
-                    <!-- animation layer -->
-                    <div class="two" id="acc_image">
-                      <img src="My_image/6agent_traj.gif" width="100%">
-                    </div>
-
-                    <!-- static image -->
-                    <img src="My_image/ACC_static.png" width="100%">
-                  </div>
-
-                  <script type="text/javascript">
-                    function acc_start() {
-                      document.getElementById("acc_image").style.opacity = "1";
-                    }
-
-                    function acc_stop() {
-                      document.getElementById("acc_image").style.opacity = "0";
-                    }
-
-                    acc_stop();
-                  </script>
+                  <img src="My_image/6agent_traj.gif" width="100%"
+                    alt="Six quadrotors flying around three obstacles to their goal positions">
                 </td>
 
 
@@ -257,6 +192,128 @@
                     A filtering-based warm-started sequential convex programming framework
                     for nonconvex multi-agent quadrotor trajectory optimization, achieving
                     significantly faster convergence and improved solution quality.
+                  </p>
+
+                </td>
+              </tr>
+
+              <tr>
+                <td colspan="2" style="padding:16px;padding-top:24px;">
+                  <h3 style="margin:0;font-size:medium;">Trajectory Optimization for Energy-Sharing UAV-UGV Systems</h3>
+                </td>
+              </tr>
+
+              <tr>
+                <td style="padding:16px;width:20%;vertical-align:middle">
+                  <img src="My_image/uav_mobile_charging.gif" width="100%"
+                    alt="A UAV visiting task locations and recharging on a ground vehicle inside charging regions">
+                </td>
+
+                <td style="padding:8px;width:80%;vertical-align:middle">
+
+                  <span class="papertitle">
+                    Nonlinear Trajectory Optimization Models for Uncrewed Aerial Vehicles
+                    with Mobile Charging Support
+                  </span>
+                  <br>
+
+                  <strong>Minsen Yuan</strong>,
+                  Amanuel Adane,
+                  <a href="https://scholar.google.com/citations?user=zzgmvzYAAAAJ&hl=en">James Humann</a>,
+                  <a href="https://scholar.google.com/citations?user=bwhxFnEAAAAJ&hl=en">Yue Yu</a>
+                  <br>
+
+                  <em>Under review, American Control Conference (ACC)</em>, 2027
+                  <br>
+
+                  <a href="https://arxiv.org/pdf/2609.40201">arXiv</a>
+
+                  <p></p>
+
+                  <p>
+                    A smooth nonlinear trajectory optimization model for a UAV that recharges on a mobile
+                    charging station, with unified battery dynamics that capture nonlinear charging and
+                    bounded-error smooth approximations of disjunctive constraints, finding high-quality
+                    solutions while reducing computation time by orders of magnitude compared with
+                    mixed-integer nonlinear programming (MINLP).
+                  </p>
+
+                </td>
+              </tr>
+
+              <tr>
+                <td style="padding:16px;width:30%;vertical-align:middle">
+                  <img src="My_image/traj.gif" width="100%">
+                </td>
+
+                <td style="padding:8px;width:80%;vertical-align:middle">
+
+                  <span class="papertitle">
+                    Nonlinear Trajectory Optimization Models for Energy-Sharing
+                    UAV-UGV Systems with Multiple Task Locations
+                  </span>
+                  <br>
+
+                  <strong>Minsen Yuan</strong>,
+                  Amanuel Adane,
+                  <a href="https://scholar.google.com/citations?user=zzgmvzYAAAAJ&hl=en">James Humann</a>,
+                  <a href="https://scholar.google.com/citations?user=bwhxFnEAAAAJ&hl=en">Yue Yu</a>
+                  <br>
+
+                  <em>arXiv preprint</em>, 2026
+                  <br>
+
+                  <a href="https://arxiv.org/pdf/2603.28447">arXiv</a>
+
+                  <p></p>
+
+                  <p>
+                    A nonlinear program (NLP) formulation for UAV-UGV trajectory optimization
+                    via smoothing of disjunctive constraints, supporting partial UAV recharge
+                    and reducing computation time by orders of magnitude over mixed-integer nonlinear (MINLP)
+                    formulations while maintaining comparable constraint satisfaction.
+                  </p>
+
+                </td>
+              </tr>
+
+              <tr>
+                <td colspan="2" style="padding:16px;padding-top:24px;">
+                  <h3 style="margin:0;font-size:medium;">Estimation-Aware Planning</h3>
+                </td>
+              </tr>
+
+              <tr>
+                <td style="padding:16px;width:20%;vertical-align:middle">
+                  <img src="My_image/eac_tracking_2.gif" width="100%"
+                    alt="UAV maneuvering toward a ground vehicle to reduce estimation uncertainty">
+                </td>
+
+                <td style="padding:8px;width:80%;vertical-align:middle">
+
+                  <span class="papertitle">
+                    Continuous-Time Estimation-Aware Optimal Control of Mobile Sensors for Target Tracking
+                  </span>
+                  <br>
+
+                  Michael States,
+                  Sharveshwaran Umashankar,
+                  <strong>Minsen Yuan</strong>,
+                  <a href="https://scholar.google.com/citations?user=bwhxFnEAAAAJ&hl=en">Yue Yu</a>
+                  <br>
+
+                  <em>arXiv preprint</em>, 2026
+                  <br>
+
+                  <a href="https://arxiv.org/pdf/2610.06654">arXiv</a>
+
+                  <p></p>
+
+                  <p>
+                    An estimation-aware optimal control method that plans mobile-sensor trajectories to reduce
+                    target-state uncertainty, coupling extended Kalman filter covariance dynamics with nonlinear
+                    sensor, target, and measurement models, while satisfying sensor constraints in continuous
+                    time even with sparse time discretization.
                   </p>
 
                 </td>
