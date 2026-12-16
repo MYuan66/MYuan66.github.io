@@ -116,6 +116,33 @@ h2 {
   font-size: 32px;
 }
 
+#experience {
+  padding: 16px;
+}
+
+.internship {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  margin-top: 16px;
+}
+
+.internship img {
+  width: 250px;
+  max-width: 100%;
+  height: auto;
+}
+
+.internship p {
+  display: flex;
+  flex: 1 1 200px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin: 0;
+}
+
 .one {
   width: 160px;
   height: 160px;
